@@ -1,0 +1,46 @@
+{
+	"patch": 6.7,
+	"data": [
+		{
+			"phase": 1,
+			"banners": {
+				"standardVersion": 5,
+				"events": {
+					"featured": [
+						{
+							"bannerName": "to-the-looking-glass-the-mademoiselle-said-1",
+							"character": "sandrone",
+							"textOffset": { "l": 50.5, "b": 10.5 }
+						},
+						{
+							"bannerName": "starry-nights-whispers-3",
+							"character": "citlali",
+							"textOffset": { "l": 50.5, "b": 10.5 }
+						}
+					],
+					"rateup": ["beidou", "diona", "freminet"]
+				},
+				"weapons": {
+					"bannerName": "epitome-invocation-101",
+					"fatepointsystem": true,
+					"featured": [
+						{ "name": "a-teaspoon-of-transcendence" },
+						{ "name": "starcallers-watch", "buttonPosition": { "l": 70 } }
+					],
+					"rateup": [
+						"favonius-sword",
+						"sacrificial-bow",
+						"dragon_s-bane",
+						"rainslasher",
+						"sacrificial-fragments"
+					],
+					"textOffset": {
+						"featured": { "l": 49.5, "t": 69 },
+						"rateup": { "l": 75.5, "b": 21, "w": 20 }
+					}
+				}
+			}
+		}
+	]
+}
+

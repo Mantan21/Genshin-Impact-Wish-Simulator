@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "Muỗng Trà Siêu Việt",
 	"a-thousand-blazing-suns": "Thiên Dương Rực Lửa",
 	"a-thousand-floating-dreams": "Cõi Mộng Ngàn Đêm",
 	"absolution": "Xá Tội",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "Rosaria",
 		"title": "Ân Điền Mũ Gai"
+	},
+	"sandrone": {
+		"name": "Sandrone",
+		"title": "Gương Soi Nỗi Lòng"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Sangonomiya Kokomi",

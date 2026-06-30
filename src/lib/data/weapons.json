@@ -1,6 +1,17 @@
 {
 	"data": [
 		{
+			"itemID": 12516,
+			"name": "a-teaspoon-of-transcendence",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "nordkrai",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
 			"itemID": 14523,
 			"name": "disaster-and-remorse",
 			"rarity": 5,

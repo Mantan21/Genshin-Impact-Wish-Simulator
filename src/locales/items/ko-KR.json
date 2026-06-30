@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "초월의 열쇠",
 	"a-thousand-blazing-suns": "타오르는 천 개의 태양",
 	"a-thousand-floating-dreams": "떠오르는 천일 밤의 꿈",
 	"absolution": "사면",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "로사리아",
 		"title": "가시관의 은혜"
+	},
+	"sandrone": {
+		"name": "산드로네",
+		"title": "물에 비친 연산식"
 	},
 	"sangonomiya-kokomi": {
 		"name": "산고노미야 코코미",

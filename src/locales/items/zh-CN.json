@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "超越之匙",
 	"a-thousand-blazing-suns": "焚曜千阳",
 	"a-thousand-floating-dreams": "千夜浮梦",
 	"absolution": "赦罪",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "罗莎莉亚",
 		"title": "棘冠恩典"
+	},
+	"sandrone": {
+		"name": "桑多涅",
+		"title": "镜水析谬"
 	},
 	"sangonomiya-kokomi": {
 		"name": "珊瑚宫心海",

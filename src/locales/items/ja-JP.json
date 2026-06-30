@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "超越の鍵",
 	"a-thousand-blazing-suns": "千烈の日輪",
 	"a-thousand-floating-dreams": "千夜に浮かぶ夢",
 	"absolution": "赦罪",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "ロサリア",
 		"title": "荊冠の恩典"
+	},
+	"sandrone": {
+		"name": "サンドローネ",
+		"title": "鏡水の解明"
 	},
 	"sangonomiya-kokomi": {
 		"name": "珊瑚宮心海",

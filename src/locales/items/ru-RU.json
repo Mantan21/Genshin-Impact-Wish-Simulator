@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "Чайная ложка трансцендентности",
 	"a-thousand-blazing-suns": "Тысяча ослепительных солнц",
 	"a-thousand-floating-dreams": "Сновидения тысячи ночей",
 	"absolution": "Отпущение грехов",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "Розария",
 		"title": "Венец милости"
+	},
+	"sandrone": {
+		"name": "Сандроне",
+		"title": "Зеркальный анализ"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Кокоми",

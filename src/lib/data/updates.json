@@ -698,12 +698,19 @@
 			]
 		},
 		{
-			"featured": true,
 			"date": "19 May 2026",
 			"description": [
 				"Add New Character: <strong> Nicole (5★)</strong>",
 				"Add New Character <strong> Prune (4★) </strong>",
 				"Add <strong> Durin 1st rerun banner </strong>"
+			]
+		},
+		{
+			"featured": true,
+			"date": "30 June 2026",
+			"description": [
+				"Add New Character: <strong> Sandrone (5★)</strong>",
+				"Add <strong> Citlali 2nd rerun banner </strong>"
 			]
 		}
 	]

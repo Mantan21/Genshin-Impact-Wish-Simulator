@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "Un cucchiaino di trascendenza",
 	"a-thousand-blazing-suns": "Mille soli ardenti",
 	"a-thousand-floating-dreams": "Mille sogni fluttuanti",
 	"absolution": "Assoluzione",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "Rosaria",
 		"title": "Benevolenza spinosa"
+	},
+	"sandrone": {
+		"name": "Sandrone",
+		"title": "Analisi speculare"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Sangonomiya Kokomi",

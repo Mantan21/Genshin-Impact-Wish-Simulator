@@ -3,6 +3,18 @@
 	"data": [
 		{
 			"itemID": 10000133,
+			"name": "sandrone",
+			"vision": "cryo",
+			"rarity": 5,
+			"origin": "nodkrai",
+			"offset": {
+				"splashArt": { "x": -0.16530054644808742, "y": 1.6243169398907105, "scale": 1.45 },
+				"wishCard": { "x": -11.685649202733485, "y": 47.794988610478356, "scale": 9.66 },
+				"button": { "w": 120, "t": 14.5, "l": 47 }
+			}
+		},
+		{
+			"itemID": 10000133,
 			"name": "lohen",
 			"vision": "cryo",
 			"rarity": 5,

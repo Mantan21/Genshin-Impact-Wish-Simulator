@@ -1,4 +1,5 @@
 {
+	"a-teaspoon-of-transcendence": "Schlüssel der Überbietung",
 	"a-thousand-blazing-suns": "Die tausend flammenden Sonnen",
 	"a-thousand-floating-dreams": "Fließende Träume von tausend Nächten",
 	"absolution": "Absolution",
@@ -455,6 +456,10 @@
 	"rosaria": {
 		"name": "Rosaria",
 		"title": "Dornige Gnade"
+	},
+	"sandrone": {
+		"name": "Sandrone",
+		"title": "Gespiegelte Analyse"
 	},
 	"sangonomiya-kokomi": {
 		"name": "Sangonomiya Kokomi",
