@@ -5,7 +5,7 @@
 			"itemID": 10000133,
 			"name": "lohen",
 			"vision": "cryo",
-			"rarity": 4,
+			"rarity": 5,
 			"origin": "mondstadt",
 			"offset": {
 				"splashArt": { "x": -3.1721311475409832, "y": 1.8019125683060109, "scale": 1.76 },

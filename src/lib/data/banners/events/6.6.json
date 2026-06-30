@@ -58,7 +58,7 @@
 							"textOffset": { "l": 50.5, "b": 10.5 }
 						}
 					],
-					"rateup": ["razor", "fischl", "prune"]
+					"rateup": ["bennett", "xiangling", "mika"]
 				},
 				"weapons": {
 					"bannerName": "epitome-invocation-100",
@@ -68,11 +68,11 @@
 						{ "name": "a-thousand-blazing-suns", "buttonPosition": { "l": 70 } }
 					],
 					"rateup": [
-						"moonweavers-dawn",
-						"the-bell",
-						"dragon_s-bane",
-						"the-widsith",
-						"mitternachts-waltz"
+						"the-alley-flash",
+						"favonius-lance",
+						"rainslasher",
+						"alley-hunter",
+						"wine-and-song"
 					],
 					"textOffset": {
 						"featured": { "l": 48.5, "t": 71 },
