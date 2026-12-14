@@ -706,7 +706,6 @@
 			]
 		},
 		{
-			"featured": true,
 			"date": "30 June 2026",
 			"description": [
 				"Add New Character: <strong> Sandrone (5★)</strong>",
@@ -717,8 +716,17 @@
 			"featured": true,
 			"date": "14 Dec 2026",
 			"description": [
+				"Add <strong> Columbina 2nd rerun banner </strong>",
+				"Add <strong> Raiden Shogun 7th rerun banner </strong>"
+			]
+		},
+		{
+			"featured": true,
+			"date": "14 Dec 2026",
+			"description": [
 				"Add New Character: <strong> Anastasya (5★)</strong>",
-				"Add New Character: <strong> Danica (5★)</strong>"
+				"Add New Character: <strong> Danica (5★)</strong>",
+				"Sorry for the late update, the missing banners will be added soon!"
 			]
 		}
 	]

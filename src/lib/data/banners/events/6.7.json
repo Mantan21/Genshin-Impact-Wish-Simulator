@@ -40,6 +40,46 @@
 					}
 				}
 			}
+		},
+		{
+			"phase": 2,
+			"banners": {
+				"standardVersion": 5,
+				"events": {
+					"featured": [
+						{
+							"bannerName": "somnias-a-luna-2",
+							"character": "columbina",
+							"textOffset": { "l": 49.5, "b": 10.5 }
+						},
+						{
+							"bannerName": "reign-of-serenity-7",
+							"character": "raiden-shogun",
+							"textOffset": { "l": 38.5, "b": 10.5 }
+						}
+					],
+					"rateup": ["ororon", "sethos", "jahoda"]
+				},
+				"weapons": {
+					"bannerName": "epitome-invocation-103",
+					"fatepointsystem": true,
+					"featured": [
+						{ "name": "nocturnes-curtain-call" },
+						{ "name": "engulfing-lightning", "buttonPosition": { "l": 70 } }
+					],
+					"rateup": [
+						"waveriding-whirl",
+						"favonius-lance",
+						"favonisu-bow",
+						"the-bell",
+						"sacrificial-sword"
+					],
+					"textOffset": {
+						"featured": { "l": 43.5, "t": 69 },
+						"rateup": { "l": 74.5, "b": 21 }
+					}
+				}
+			}
 		}
 	]
 }
