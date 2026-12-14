@@ -2,6 +2,42 @@
 	"onlyStandard": ["amber", "kaeya", "lisa"],
 	"data": [
 		{
+			"itemID": 10000147,
+			"name": "danica",
+			"vision": "electro",
+			"rarity": 5,
+			"origin": "snezhnaya",
+			"offset": {
+				"splashArt": { "x": 3.1016483516483513, "y": 1.2046703296703296, "scale": 2.05 },
+				"wishCard": { "x": -48.80026152337365, "y": 72.75514874141876, "scale": 16.94 },
+				"button": { "w": 190, "t": 16, "l": 47 }
+			}
+		},
+		{
+			"itemID": 10000149,
+			"name": "anastasya",
+			"vision": "cryo",
+			"rarity": 5,
+			"origin": "snezhnaya",
+			"offset": {
+				"splashArt": { "x": -6.743131868131869, "y": 1.1373626373626373, "scale": 2.12 },
+				"wishCard": { "x": 25.871199738476626, "y": 58.67505720823799, "scale": 17.29 },
+				"button": { "w": 140, "t": 17, "l": 47 }
+			}
+		},
+		{
+			"itemID": 10000148,
+			"name": "alyosha",
+			"vision": "electro",
+			"rarity": 4,
+			"origin": "snezhnaya",
+			"release": "7.0-1",
+			"offset": {
+				"splashArt": { "x": -2.193681318681319, "y": 1.23489010989011, "scale": 1.1 },
+				"wishCard": { "x": -24.91010134030729, "y": 43.74141876430206, "scale": 7.23 }
+			}
+		},
+		{
 			"itemID": 10000133,
 			"name": "sandrone",
 			"vision": "cryo",

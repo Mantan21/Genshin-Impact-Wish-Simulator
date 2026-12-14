@@ -1,6 +1,39 @@
 {
 	"data": [
 		{
+			"itemID": 12517,
+			"name": "torrents-of-spring",
+			"rarity": 5,
+			"weaponType": "claymore",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 15517,
+			"name": "silverdawn",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
+			"itemID": 15437,
+			"name": "breezeborne-refrain",
+			"rarity": 5,
+			"weaponType": "bow",
+			"limited": true,
+			"origin": "snezhnaya",
+			"offset": {
+				"button": { "t": 1, "w": 70, "l": 38 }
+			}
+		},
+		{
 			"itemID": 12516,
 			"name": "a-teaspoon-of-transcendence",
 			"rarity": 5,

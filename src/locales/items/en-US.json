@@ -16,6 +16,7 @@
 	"black-tassel": "Black Tassel",
 	"bloodsoaked-ruins": "Bloodsoaked Ruins",
 	"bloodtained-greatsword": "Bloodtained Greatsword",
+	"breezeborne-refrain": "Breezeborne Refrain",
 	"calamity-queller": "Calamity Queller",
 	"cashflow-supervision": "Cashflow Supervision",
 	"cool-steel": "Cool Steel",
@@ -84,6 +85,7 @@
 	"sacrificial-sword": "Sacrificial Sword",
 	"sacrificers-staff": "Sacrificer's Staff",
 	"sharpshooter_s-oath": "Sharpshooter's Oath",
+	"silverdawn": "Silverdawn",
 	"silvershower-heartstrings": "Silvershower Heartstrings",
 	"skyrider-sword": "Skyrider Sword",
 	"skyward-atlas": "Skyward Atlas",
@@ -114,6 +116,7 @@
 	"thrilling-tales-of-dragon-slayers": "Thrilling Tales of Dragon Slayers",
 	"thundering-pulse": "Thundering Pulse",
 	"tome-of-the-eternal-flow": "Tome of the Eternal Flow",
+	"torrents-of-spring": "Torrents of Spring",
 	"tulaytullah_s-remembrance": "Tulaytullah's Remembrance",
 	"uraku-misugiri": "Uraku Misugiri",
 	"verdict": "Verdict",
@@ -137,9 +140,17 @@
 		"name": "Alhaitham",
 		"title": "Admonishing Instruction"
 	},
+	"alyosha": {
+		"name": "Alyosha",
+		"title": "Swift-Striding Hound"
+	},
 	"amber": {
 		"name": "Amber",
 		"title": "Outrider Knights of Favonius"
+	},
+	"anastasya": {
+		"name": "Anastasya",
+		"title": "Frostcrown Revival"
 	},
 	"arataki-itto": {
 		"name": "Arataki Itto",
@@ -212,6 +223,10 @@
 	"dahlia": {
 		"name": "Dahlia",
 		"title": "Ode and Oblation"
+	},
+	"danica": {
+		"name": "Danica",
+		"title": "Winter Palace's Attendant Shadow"
 	},
 	"dehya": {
 		"name": "Dehya",

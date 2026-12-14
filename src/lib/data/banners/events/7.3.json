@@ -1,0 +1,46 @@
+{
+	"patch": 7.3,
+	"data": [
+		{
+			"phase": 1,
+			"banners": {
+				"standardVersion": 5,
+				"events": {
+					"featured": [
+						{
+							"bannerName": "darkest-night-turns-to-dawn-1",
+							"character": "anastasya",
+							"textOffset": { "l": 50.5, "b": 10.5 }
+						},
+						{
+							"bannerName": "in-the-pale-stars-service-1",
+							"character": "danica",
+							"textOffset": { "l": 50.5, "b": 10.5 }
+						}
+					],
+					"rateup": ["layla", "sucrose", "alyosha"]
+				},
+				"weapons": {
+					"bannerName": "epitome-invocation-102",
+					"fatepointsystem": true,
+					"featured": [
+						{ "name": "silverdawn" },
+						{ "name": "torrents-of-spring", "buttonPosition": { "l": 70 } }
+					],
+					"rateup": [
+						"breezeborne-refrain",
+						"favonius-lance",
+						"lion_s-roar",
+						"rainslasher",
+						"sacrificial-fragments"
+					],
+					"textOffset": {
+						"featured": { "l": 48.5, "t": 74 },
+						"rateup": { "l": 73, "b": 20 }
+					}
+				}
+			}
+		}
+	]
+}
+
